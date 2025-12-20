@@ -1,9 +1,7 @@
-# Savaiinaea Silva | Developer & Automation Student
+# Savaiinaea Silva | Business Process Automation
 📍 Oʻahu, Hawaiʻi
 
-Self-taught developer and Linux enthusiast transitioning from construction. I specialize in building replicable concepts and automating workflows.
-
-**Current Focus:** Web vulnerabilities & Linux privilege escalation  
+**Current Focus:** Automation & Cloud Infrastructure
 **Philosophy:** Grit over ego. Continuous learning over static knowledge.
 
 ## 🚀 Technical Skills
